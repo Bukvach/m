@@ -15,9 +15,9 @@ public class Main {
 
         libary.addBook(b1);
         libary.addBook(b2);
-    libary.addBook(b3);
-    libary.addBook(b4);
-    libary.addBook(b5);
+        libary.addBook(b3);
+        libary.addBook(b4);
+        libary.addBook(b5);
 
         System.out.println("--- ВЫДАЁМ КНИГИ ---");
         b1.borrow();
@@ -39,10 +39,10 @@ public class Main {
         System.out.println("\n--- ЛУЧШАЯ КНИГА ---");
         Book best = libary.getBestBook();
         if (best != null) {
-            System.out.println("лучшая книга: " + best.getTitle() + " (Рейтинг: " + best.getRating() +")");
+            System.out.println("лучшая книга: " + best.getTitle() + " (Рейтинг: " + best.getRating() + ")");
 
 
         }
-
+        System.out.println("Проект сдан!");
     }
 }
